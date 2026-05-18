@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Butler Power Washing & Window Cleaning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .heading-font { font-family: 'Playfair Display', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .service-card:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white text-2xl font-bold">B</div>
+                <div>
+                    <span class="heading-font text-2xl font-bold tracking-tight">The Butler</span>
+                    <p class="text-xs text-zinc-500 -mt-1">Power Washing & Window Cleaning</p>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition-colors">Home</a>
+                <a href="#services" class="hover:text-blue-600 transition-colors">Services</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="#gallery" class="hover:text-blue-600 transition-colors">Gallery</a>
+                <a href="#book" class="hover:text-blue-600 transition-colors">Book Now</a>
+            </div>
+            <a href="#book" 
+               class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 transition-all">
+                <i class="fas fa-calendar"></i> Get Quote / Book
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6 pt-20">
+            <div class="max-w-2xl">
+                <h1 class="heading-font text-6xl md:text-7xl font-bold leading-none mb-6">
+                    Sparkling Clean<br>Properties You’ll Love
+                </h1>
+                <p class="text-xl mb-8 text-zinc-100">
+                    Professional power washing, soft washing, and window cleaning services. 
+                    Making homes and businesses shine since 2015.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#book" 
+                       class="bg-white text-zinc-900 hover:bg-amber-400 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center gap-3 transition-all">
+                        <i class="fas fa-calendar-check"></i> Book Appointment
+                    </a>
+                    <a href="tel:555-123-4567" 
+                       class="border border-white hover:bg-white/10 px-8 py-4 rounded-2xl font-semibold text-lg flex items-center gap-3 transition-all">
+                        <i class="fas fa-phone"></i> (555) 123-4567
+                    </a>
+                </div>
+                <div class="mt-12 flex items-center gap-8 text-sm">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span>Licensed & Insured</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span>100% Satisfaction Guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="bg-white py-6 border-b">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-3 md:grid-cols-6 gap-8 items-center text-center">
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">500+</div>
+                <div class="text-sm text-zinc-500">Happy Customers</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">8</div>
+                <div class="text-sm text-zinc-500">Years Experience</div>
+            </div>
+            <div class="text-center">
+                <div class="text-3xl font-bold text-blue-600">98%</div>
+                <div class="text-sm text-zinc-500">Repeat Rate</div>
+            </div>
+            <div class="col-span-3 md:col-span-3 flex justify-center gap-8">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Google_Bard_logo.svg/1280px-Google_Bard_logo.svg.png" alt="Google" class="h-8 opacity-75">
+                <img src="https://www.facebook.com/images/fb_icon_325x325.png" alt="Facebook" class="h-8 opacity-75">
+                <div class="text-yellow-500 text-2xl">★★★★★</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="bg-blue-100 text-blue-700 text-sm font-semibold px-4 py-2 rounded-full">OUR SERVICES</span>
+                <h2 class="heading-font text-5xl font-bold mt-4">Expert Cleaning Solutions</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white border border-zinc-200 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/1015/800/600" alt="House Washing" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Power Washing & Soft Washing</h3>
+                        <p class="text-zinc-600 mb-6">Driveways, sidewalks, decks, patios, roofs, and exterior walls. Safe, effective cleaning that restores your property.</p>
+                        <div class="font-semibold text-blue-600">$199 – $799</div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white border border-zinc-200 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/201/800/600" alt="Window Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Window Cleaning</h3>
+                        <p class="text-zinc-600 mb-6">Interior & exterior residential and commercial windows. Streak-free results with eco-friendly solutions.</p>
+                        <div class="font-semibold text-blue-600">$149 – $499</div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white border border-zinc-200 rounded-3xl overflow-hidden">
+                    <img src="https://picsum.photos/id/133/800/600" alt="Gutter Cleaning" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Gutter Cleaning & More</h3>
+                        <p class="text-zinc-600 mb-6">Gutter cleaning, pressure washing for fences, sidewalks, and commercial fleet washing.</p>
+                        <div class="font-semibold text-blue-600">Custom Pricing</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#book" class="inline-flex items-center gap-3 bg-zinc-900 text-white px-10 py-5 rounded-2xl hover:bg-black transition-colors text-lg font-medium">
+                    View All Services & Pricing <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-zinc-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <img src="https://picsum.photos/id/64/800/900" alt="Daniel A. Butler" class="rounded-3xl shadow-2xl">
+            </div>
+            <div>
+                <span class="text-blue-400 font-semibold">MEET THE OWNER</span>
+                <h2 class="heading-font text-5xl font-bold mt-4 mb-8">Hi, I'm Daniel A. Butler</h2>
+                <p class="text-lg text-zinc-300 leading-relaxed">
+                    With over 8 years of experience in exterior cleaning, I founded The Butler Power Washing & Window Cleaning to deliver exceptional service with honesty and integrity. 
+                </p>
+                <p class="text-lg text-zinc-300 leading-relaxed mt-6">
+                    We use top-of-the-line equipment and environmentally responsible methods to make your property look brand new. Family-owned and operated, we treat every job like it's our own home.
+                </p>
+                <div class="mt-12 grid grid-cols-2 gap-8">
+                    <div>
+                        <div class="text-4xl font-bold text-blue-400">500+</div>
+                        <div class="text-zinc-400">Properties Cleaned</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-blue-400">100%</div>
+                        <div class="text-zinc-400">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-5xl font-bold">Our Work</h2>
+                <p class="text-zinc-600 mt-3">Before & After transformations</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <img src="https://picsum.photos/id/1015/600/600" class="rounded-3xl aspect-square object-cover hover:scale-105 transition-transform cursor-pointer" alt="Before After 1">
+                <img src="https://picsum.photos/id/133/600/600" class="rounded-3xl aspect-square object-cover hover:scale-105 transition-transform cursor-pointer" alt="Before After 2">
+                <img src="https://picsum.photos/id/201/600/600" class="rounded-3xl aspect-square object-cover hover:scale-105 transition-transform cursor-pointer" alt="Before After 3">
+                <img src="https://picsum.photos/id/251/600/600" class="rounded-3xl aspect-square object-cover hover:scale-105 transition-transform cursor-pointer" alt="Before After 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book" class="py-24 bg-gradient-to-br from-blue-600 to-indigo-700 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-5xl font-bold">Book Your Cleaning Today</h2>
+                <p class="text-xl text-blue-100 mt-3">Get a free quote in under 60 seconds</p>
+            </div>
+            
+            <form id="bookingForm" class="bg-white/10 backdrop-blur-lg border border-white/20 p-10 rounded-3xl">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Full Name</label>
+                        <input type="text" id="name" required class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white placeholder:text-white/60">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="phone" required class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white placeholder:text-white/60">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Email</label>
+                        <input type="email" id="email" required class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white placeholder:text-white/60">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Service Needed</label>
+                        <select id="service" class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white">
+                            <option>House Power Washing</option>
+                            <option>Window Cleaning</option>
+                            <option>Soft Washing</option>
+                            <option>Gutter Cleaning</option>
+                            <option>Full Exterior Package</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="mt-8">
+                    <label class="block text-sm font-medium mb-2">Preferred Date</label>
+                    <input type="date" id="date" class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white">
+                </div>
+                
+                <div class="mt-8">
+                    <label class="block text-sm font-medium mb-2">Property Address</label>
+                    <input type="text" id="address" required class="w-full px-5 py-4 bg-white/20 border border-white/30 rounded-2xl focus:outline-none focus:border-white placeholder:text-white/60">
+                </div>
+                
+                <div class="mt-10">
+                    <button type="submit"
+                            class="w-full bg-white text-indigo-700 hover:bg-amber-300 py-6 rounded-2xl text-xl font-semibold transition-all flex items-center justify-center gap-3">
+                        <i class="fas fa-paper-plane"></i> REQUEST QUOTE & BOOK
+                    </button>
+                </div>
+                <p class="text-center text-xs text-blue-100 mt-6">We'll contact you within 24 hours to confirm</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 text-zinc-400 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+            <div>
+                <div class="flex items-center gap-3 text-white">
+                    <div class="w-10 h-10 bg-blue-600 rounded-2xl flex items-center justify-center text-2xl">B</div>
+                    <span class="heading-font text-3xl font-bold">The Butler</span>
+                </div>
+                <p class="mt-6 text-sm">Professional exterior cleaning services you can trust.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-white mb-4">Services</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>Power Washing</li>
+                    <li>Window Cleaning</li>
+                    <li>Soft Washing</li>
+                    <li>Gutter Cleaning</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold text-white mb-4">Contact</h4>
+                <p class="text-sm">(555) 123-4567</p>
+                <p class="text-sm">info@thebutlerclean.com</p>
+                <p class="text-sm mt-6">Serving Your City & Surrounding Areas</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+                <div class="flex gap-6 text-2xl">
+                    <i class="fab fa-facebook hover:text-white cursor-pointer"></i>
+                    <i class="fab fa-instagram hover:text-white cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs mt-16 border-t border-zinc-800 pt-8">
+            © 2026 The Butler Power Washing & Window Cleaning. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Thank you! Your request has been received. Daniel will contact you shortly.");
+            this.reset();
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
